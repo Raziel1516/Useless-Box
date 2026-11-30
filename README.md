@@ -3,6 +3,16 @@
 Firmware per Waveshare RP2040 Zero controllo 2 servo, 8 NeoPixel, vibro,
 SWITCH e pulsante di spegnimento.
 
+# TO DO...:
+
+Ridisegnare tutto facendolo modulare. Creare blocco con elettronica e servo già pronti.
+Abbassare il box se si mantiene questo design o ricrearlo a "scrigno".
+Aggiungere anche un piccolo display OLED per "mimica/emoji" e messaggi?
+
+# Box
+
+Disegnato in Fusion 360. Realizzato con BambuLab A1 profilo: altezza layer 0,16mm velocità 50%.
+
 # Contenuto
 
 Pin: latch (power on) GP26, switch GP29, power off GP9, sportello GP14, personaggio GP15, LED GP13, vibro GP12
@@ -12,6 +22,22 @@ Selezione: mashup casuale di azioni (50%), altrimenti personalità pesata sul li
 Idle : "respiro" LED, più scenette autonome: sbircio, controllo, spiraglio, coperchio pazzo
 Timeout: dopo 1 minuto senza switch: sbirciatina, poi latch LOW
 
+# Materiale impiegato
+
+- Batteria 18650
+- Modulo TP4056 con USB C per ricarica e sicurezza
+- Modulo latch MOSFET (custom PCB dual MOSFET)
+- Modulo vibro (si può ometterre)
+- Modulo RGB WS2812b (custom PCB)
+- Modulo DC-DC BOOST 5V (IN 1-5V; OUT 5V)
+- Due pulsanti
+- Uno switch a levetta piatta
+- Due micro servo MG90S
+- Inserti a caldo M2
+- 6 viti svasate M2x8mm
+- Il pupazzo preferito della vittima
+- Biadesivo e colla a caldo
+  
 ## Mashup casuale delle azioni
 
 Per evitare la ripetitività, le animazioni non sono più solo le 26 personalità
