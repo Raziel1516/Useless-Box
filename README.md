@@ -82,5 +82,5 @@ switch è OFF, ogni 8-20 secondi può fare una scenetta breve da sola:
 
 - **SBIRCIO**: apre uno spiraglio, si affaccia, rientra e richiude.
 - **CONTROLLO**: apre, guarda fuori, rientra e richiude.
-- **SPIROGOLIO**: solo un'apertura minima, come un respiro.
+- **SPIRAGLIO**: solo un'apertura minima, come un respiro.
 - **COPERCHIO PAZZO**: apre e sbatacchia il coperchio più volte.
